@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="46" viewBox="0 0 248 46" role="img" aria-label="Featured projects" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Featured projects</title>
+<defs>
+<linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090e1a"/><stop offset="1" stop-color="#151c33"/></linearGradient>
+<linearGradient id="glp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".17"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+<linearGradient id="stp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".65"/><stop offset=".45" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity=".32"/></linearGradient>
+<linearGradient id="shp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="blp" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="clp"><rect width="248" height="46" rx="23"/></clipPath><clipPath id="pcp"><rect x="2" y="2" width="244" height="42" rx="21"/></clipPath>
+</defs>
+<g clip-path="url(#clp)">
+<rect width="248" height="46" fill="url(#bgp)"/>
+<g filter="url(#blp)">
+<circle cx="45" cy="12" r="23" fill="#fb923c" opacity=".6"><animate attributeName="cx" values="45;79;45" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="211" cy="37" r="25" fill="#ec4899" opacity=".55"><animate attributeName="cy" values="37;25;37" dur="13s" repeatCount="indefinite"/></circle>
+<circle cx="136" cy="16" r="14" fill="#a855f7" opacity=".4"><animate attributeName="cx" values="136;99;136" dur="9s" repeatCount="indefinite"/></circle>
+</g>
+</g><rect x="2" y="2" width="244" height="42" rx="21" fill="url(#glp)" stroke="url(#stp)" stroke-width="1.3"/><g clip-path="url(#pcp)"><g><animateTransform attributeName="transform" type="translate" from="0 0" to="504 0" dur="6s" repeatCount="indefinite"/><rect x="-198" y="-28" width="90" height="102" fill="url(#shp)" transform="skewX(-20)"/></g></g><circle cx="26" cy="23" r="6" fill="#fdba74"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle><text x="46" y="29" font-size="19" font-weight="700" fill="#fff">Featured projects</text>
+</svg>
